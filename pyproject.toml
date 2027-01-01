@@ -1,0 +1,12 @@
+[build-system]
+requires = ["scikit-build-core>=0.10", "pybind11"]
+build-backend = "scikit_build_core.build"
+
+[project]
+name = "proximity"
+version = "0.1.0"
+description = "Python library for proximity analysis based on the x minute city"
+requires-python = ">=3.9"
+
+[tool.scikit-build]
+cmake.source-dir = "."
