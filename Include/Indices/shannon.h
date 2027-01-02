@@ -10,17 +10,22 @@ private:
     int _total_amenity_count = 0;
     float _shannon_diversity_index = 0.0f;
 
+
 public:
 
     Shannon() = default;
 
     // Getters
-    std::vector<int> getShannonDataset() const {
+    std::vector<int> getShannonDataset()  {
         return _shannon_dataset;
     }
 
-    int getTotalAmenityCount() const {
+    int getTotalAmenityCount()  {
         return _total_amenity_count;
+    }
+
+    float getShannonDiversityIndex()  {
+        return _shannon_diversity_index;
     }
 
     // Setters
@@ -29,9 +34,8 @@ public:
     }
 
     // Methods
-    void load_shannon_dataset(const std::vector<int>& dataset);
-
-    [[nodiscard]] int total_amenity_count();
+    void load_shannon_dataset(std::vector<int>& dataset);
+    float calculate_shannon_index();
 };
 
 #endif
