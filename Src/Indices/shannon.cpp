@@ -1,8 +1,5 @@
 #include "Indices/shannon.h"
 
-#include <format>
-#include <iomanip>
-
 #include "pybind11/pybind11.h"
 #include <pybind11/stl.h>
 #include <vector>
@@ -57,6 +54,7 @@ float Shannon::calculate_shannon_index()  {
     for (int i =0 ; i < number_of_amenities; i++) {
         log_sum += log_pi[i];
     }
+
 
     return abs(log_sum);
 
